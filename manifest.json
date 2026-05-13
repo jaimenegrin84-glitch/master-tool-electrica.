@@ -1,0 +1,16 @@
+{
+  "name": "Ingeniería Macuspana Master Tool",
+  "short_name": "Ingeniería",
+  "description": "Cálculos eléctricos para mantenimiento de calderas",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0891b2",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3067/3067451.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
